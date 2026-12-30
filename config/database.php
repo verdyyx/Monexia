@@ -2,6 +2,19 @@
 
 use Illuminate\Support\Str;
 
+$mysqlSslCa = null;
+foreach ([
+    env('MYSQL_ATTR_SSL_CA'),
+    base_path('certs/isrgrootx1.pem'),
+    '/etc/ssl/certs/ca-certificates.crt',
+    '/etc/pki/tls/certs/ca-bundle.crt',
+] as $candidate) {
+    if (is_string($candidate) && $candidate !== '' && is_file($candidate)) {
+        $mysqlSslCa = $candidate;
+        break;
+    }
+}
+
 return [
 
     /*
@@ -59,7 +72,7 @@ return [
             'strict' => true,
             'engine' => null,
             'options' => extension_loaded('pdo_mysql') ? array_filter([
-                PDO::MYSQL_ATTR_SSL_CA => env('MYSQL_ATTR_SSL_CA'),
+                PDO::MYSQL_ATTR_SSL_CA => $mysqlSslCa,
             ]) : [],
         ],
 
