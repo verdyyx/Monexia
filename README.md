@@ -1,67 +1,195 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
-
 <p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
+  <img src="public/favicon.svg" width="72" height="72" alt="Logo Monexia">
 </p>
 
-## About Laravel
+<h1 align="center">Monexia</h1>
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+<p align="center">
+  <strong>Sistem Informasi Manajemen Keuangan Pribadi</strong><br>
+  Membantu mencatat, memantau, dan menganalisis pemasukan, pengeluaran, tabungan, hutang/piutang, serta anggaran bulanan dalam satu antarmuka <em>dark mode</em> modern.
+</p>
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+<p align="center">
+  <img src="https://img.shields.io/badge/Laravel-10-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel 10">
+  <img src="https://img.shields.io/badge/PHP-8.1%2B-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP 8.1+">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS 3.4">
+  <img src="https://img.shields.io/badge/MySQL-8.0-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL 8.0">
+  <img src="https://img.shields.io/badge/Chart.js-4-FF6384?style=flat-square&logo=chartdotjs&logoColor=white" alt="Chart.js 4">
+  <img src="https://img.shields.io/badge/Vite-5-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 5">
+</p>
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+---
 
-## Learning Laravel
+## Pembuat
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+| Keterangan | Detail |
+| :--- | :--- |
+| **Nama** | Muhammmad Vierdian Aguina |
+| **GitHub** | [@verdyyx](https://github.com/verdyyx) |
+| **Email** | verdyy02@gmail.com |
+| **Repository** | [github.com/verdyyx/Monexia](https://github.com/verdyyx/Monexia) |
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## Tentang Monexia
 
-## Laravel Sponsors
+**Monexia** adalah aplikasi web manajemen keuangan pribadi berbahasa Indonesia dengan format mata uang Rupiah (`Rp 1.000.000`). Aplikasi ini dirancang dengan pemisahan peran ketat antara **Administrator** dan **Pengguna** sehingga privasi data keuangan setiap pengguna tetap terjaga.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+- Pengunjung dapat mendaftar melalui halaman utama; akun baru berstatus **menunggu** hingga disetujui oleh admin.
+- Satu halaman login untuk semua peran dengan pengalihan otomatis ke dashboard sesuai *role*.
+- **Admin tidak dapat melihat** saldo, dompet, transaksi, tabungan, hutang/piutang, anggaran, maupun laporan keuangan pengguna.
 
-### Premium Partners
+---
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+## Teknologi yang Dipakai
 
-## Contributing
+### Backend
+- **PHP** `^8.1`
+- **Laravel** `^10.10` (Blade Template, Eloquent ORM, Middleware, Migration, Seeder)
+- **MySQL** `8.0` (relasi foreign key, indeks komposit, transaksi database atomik)
+- **Barryvdh Laravel DomPDF** `^2.2` (ekspor laporan PDF A4)
+- **Maatwebsite Excel** `^3.1` (ekspor laporan Excel `.xlsx`)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### Frontend & UI/UX
+- **Tailwind CSS** `^3.4.17` & **PostCSS / Autoprefixer**
+- **Vite** `^5.0` & `laravel-vite-plugin`
+- **Chart.js** `^4.6.4` (grafik aktivitas harian, tren bulanan, dan donat komposisi pengeluaran)
+- **Axios** `^1.6.4`
+- **Google Fonts — Poppins**
+- **Ikon SVG inline** bergaya minimalis (Lucide-style)
 
-## Code of Conduct
+---
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+## Fitur Utama
 
-## Security Vulnerabilities
+### Halaman Publik & Autentikasi
+- **Halaman Utama**: hero dengan pratinjau antarmuka, ringkasan fitur, cara kerja 3 langkah, informasi keamanan & privasi, CTA, dan footer.
+- **Registrasi**: pendaftar baru otomatis berstatus `pending` dan belum bisa masuk ke dashboard sebelum dikonfirmasi admin.
+- **Login Tunggal**: mengarahkan otomatis ke `/admin` atau `/dashboard` sesuai peran, serta menolak login untuk akun berstatus `pending`, `rejected`, atau `inactive`.
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Panel Administrator (`/admin`)
+- **Dashboard Admin**: ringkasan jumlah pengguna (`Total`, `Menunggu`, `Aktif`, `Nonaktif/Ditolak`), antrean pendaftar terbaru, aktivitas admin terbaru, dan pengguna terdaftar terbaru.
+- **Persetujuan Pendaftar**: lihat tab `Menunggu` & `Ditolak`, cari pendaftar, **Setujui** atau **Tolak** (dengan alasan opsional).
+- **Kelola Pengguna**: cari, filter status, lihat detail akun (tanpa data keuangan), edit profil, nonaktifkan/aktifkan kembali, reset password, dan hapus permanen.
+- **Log Aktivitas Admin**: mencatat setiap aksi administratif (setujui, tolak, edit, aktif/nonaktifkan, reset password, hapus).
+- **Profil & Ganti Password Admin**.
 
-## License
+### Dashboard Pengguna (`/dashboard`)
+- **Ringkasan Keuangan**: total saldo besar dengan tombol sembunyikan saldo (tersimpan di `localStorage`), pemilih bulan, pemasukan, pengeluaran, total tabungan, sisa hutang aktif, dan banner peringatan anggaran.
+- **Multi Dompet & Pindah Dana**: kelola akun `Tunai`, `Bank`, dan `E-Wallet`, tandai dompet utama, pindah dana antar dompet (termasuk biaya admin opsional) secara atomik dengan pembatalan otomatis mengembalikan saldo.
+- **Kategori**: kategori bawaan sistem (pemasukan & pengeluaran) serta CRUD kategori buatan sendiri.
+- **Transaksi**: tambah, ubah, hapus, cari, dan filter berdasarkan jenis, dompet, kategori, serta rentang tanggal dengan sinkronisasi saldo otomatis.
+- **Target Tabungan**: target nominal dan tenggat waktu, progress bar, setoran/penarikan (opsional terhubung dompet), dan status otomatis **Tercapai**.
+- **Hutang & Piutang**: pelacakan jatuh tempo (badge `Terlambat` / `Segera Jatuh Tempo`), riwayat cicilan, dan status otomatis **Belum Lunas / Dicicil / Lunas**.
+- **Anggaran Bulanan**: batas pengeluaran per kategori dengan ambang peringatan yang dapat diatur, peringatan visual (`Aman`, `Hampir Habis`, `Melewati Batas`), serta fitur **Salin Bulan Lalu**.
+- **Analisis Keuangan**: perbandingan antar bulan, rasio sisa dana, grafik tren `3 / 6 / 12` bulan, komposisi pengeluaran per kategori, dan **insight otomatis berbasis aturan**.
+- **Laporan & Ekspor**: filter periode, preset cepat (`Bulan Ini`, `Bulan Lalu`, `3 Bulan Terakhir`), pratinjau tabel, serta unduh **PDF** dan **Excel (`.xlsx`)**.
+- **Profil & Ganti Password Pengguna**.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-"# Monexia" 
+---
+
+## Desain & Pengalaman Pengguna
+
+- **Tema Dark Mode**: latar `#0B0A12`, kartu `#12111A`, border halus `#24222F`, aksen lavender `#A99BE8`, hijau `#34D399` (pemasukan), merah `#F87171` (pengeluaran), amber `#FBBF24` (peringatan).
+- **Desktop**: sidebar ikon ramping yang bisa di-scroll dengan *floating tooltip*, serta navbar dan sidebar *sticky*.
+- **Mobile (HP)**: tanpa tombol hamburger — menggunakan **floating bottom bar bergaya Liquid Glass glossy** dan sheet **Menu Lainnya**, modal scrollable ramah keyboard HP, serta pencegahan auto-zoom input iOS.
+- **Animasi**: *morph animation* pada tombol dan ikon, *stagger* mengalir jeda `40ms` antar item, *View Transitions* & *layout animation* halus, serta *lazy scroll reveal* khusus di halaman utama (mendukung `prefers-reduced-motion`).
+
+---
+
+## Keamanan & Integritas Data
+
+- Password di-hash menggunakan **bcrypt** (`Hash::make`).
+- Validasi seluruh input dan proteksi **CSRF** di setiap formulir mutasi.
+- Middleware `auth`, `active.user`, dan `role` membatasi akses berdasarkan peran dan status akun.
+- Isolasi kepemilikan data: setiap pengguna hanya dapat mengakses dan memodifikasi datanya sendiri (`user_id = auth()->id()`).
+- Perubahan saldo dompet, transfer, setoran tabungan, dan cicilan hutang/piutang dibungkus dalam `DB::transaction()` dengan `lockForUpdate()`.
+
+---
+
+## Struktur Database
+
+Tabel utama pada database MySQL `monexia`:
+
+- `users` — akun admin & user beserta `role`, `status`, `rejection_reason`, dan riwayat persetujuan
+- `wallets` — dompet/akun (`cash`, `bank`, `ewallet`)
+- `categories` — kategori bawaan (`is_default = true`) dan buatan pengguna
+- `transactions` — catatan pemasukan & pengeluaran
+- `wallet_transfers` — riwayat pindah dana antar dompet
+- `saving_goals` & `saving_deposits` — target tabungan beserta riwayat setoran/penarikan
+- `debts` & `debt_payments` — hutang/piutang beserta riwayat cicilan
+- `budgets` — anggaran bulanan per kategori dengan ambang peringatan
+- `admin_activity_logs` — log aktivitas administratif (tidak menyimpan data keuangan pengguna)
+
+---
+
+## Cara Instalasi & Menjalankan
+
+### 1. Prasyarat
+- PHP `8.1+` (ekstensi `gd`, `mbstring`, `openssl`, `pdo_mysql`, `xml`, `zip`, `intl`)
+- Composer
+- Node.js & npm
+- MySQL `8.0+` (disarankan menggunakan **Laragon**)
+
+### 2. Langkah Instalasi
+```bash
+# Clone repository
+git clone https://github.com/verdyyx/Monexia.git
+cd Monexia
+
+# Install dependensi PHP & JavaScript
+composer install
+npm install
+
+# Salin konfigurasi environment & buat application key
+cp .env.example .env
+php artisan key:generate
+```
+
+### 3. Konfigurasi Database
+Buat database MySQL bernama `monexia`, lalu sesuaikan file `.env`:
+```env
+APP_NAME=Monexia
+APP_URL=http://localhost:8000
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=monexia
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Jalankan migrasi dan seeder:
+```bash
+php artisan migrate:fresh --seed
+```
+
+### 4. Build Aset & Jalankan Aplikasi
+```bash
+# Build aset produksi (disarankan agar tidak bergantung pada Vite dev server)
+npm run build
+
+# Jalankan server Laravel
+php artisan serve
+```
+Lalu buka **`http://127.0.0.1:8000`** di browser.
+
+> **Tips:** Jika sebelumnya pernah menjalankan `npm run dev`, pastikan menghentikannya atau menghapus file `public/hot` sebelum memakai hasil `npm run build` agar halaman tidak macet mencari server Vite.
+
+---
+
+## Akun Demo (Hasil Seeder)
+
+| Peran | Email | Password | Status |
+| :--- | :--- | :--- | :--- |
+| **Admin** | `admin@monexia.test` | `admin12345` | `active` |
+| **User Contoh** | `user@monexia.test` | `user12345` | `active` *(dengan data dummy 3 bulan)* |
+| **Pendaftar Dummy** | `siti@monexia.test` | `user12345` | `pending` |
+| **Pendaftar Dummy** | `andi@monexia.test` | `user12345` | `pending` |
+
+---
+
+## Lisensi
+
+Proyek ini dibuat untuk tujuan pembelajaran dan pengembangan pribadi menggunakan framework [Laravel](https://laravel.com) berlisensi [MIT](https://opensource.org/licenses/MIT).
